@@ -1,0 +1,19 @@
+{
+  "name": "Billiards.Tests.PlayMode",
+  "references": [
+    "Billiards.Runtime"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false,
+  "rootNamespace": "",
+  "optionalUnityReferences": [
+    "TestAssemblies"
+  ]
+}

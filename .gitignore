@@ -8,3 +8,4 @@ Logs/
 UserSettings/
 *.csproj
 *.sln
+TestResults-*.xml
