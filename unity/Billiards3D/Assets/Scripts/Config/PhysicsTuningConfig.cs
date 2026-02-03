@@ -6,6 +6,7 @@ public class PhysicsTuningConfig : ScriptableObject
     [Header("Friction")]
     public float RollingFriction = 0.02f;
     public float SlidingFriction = 0.06f;
+    public float StopSpeed = 0.02f;
 
     [Header("Spin")]
     public float SpinDecay = 0.4f;
