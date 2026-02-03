@@ -4,6 +4,9 @@
 EditorBuildSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 2
-  m_Scenes: []
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/BilliardsMain.unity
+    guid: b566d48b8bea346bf9a9bd122f6071c2
   m_configObjects: {}
   m_UseUCBPForAssetBundles: 0
